@@ -1,0 +1,229 @@
+.adopt-main {
+  padding-block: var(--space-6) var(--space-7);
+}
+
+.adopt-heading {
+  margin-bottom: var(--space-6);
+  text-align: center;
+}
+
+.adopt-heading h1 {
+  font-size: clamp(2rem, 5vw, 3rem);
+}
+
+.adopt-heading p {
+  margin-top: var(--space-2);
+  color: var(--color-text-muted);
+}
+
+.adopt-layout {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-5);
+}
+
+.adopt-filters {
+  display: flex;
+  flex: 0 0 15rem;
+  flex-direction: column;
+  gap: var(--space-4);
+  padding: var(--space-5);
+}
+
+.adopt-filters h2,
+.pets-heading h2 {
+  font-size: 1.5rem;
+}
+
+.filter-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  border: 0;
+}
+
+.filter-group legend,
+.filter-label {
+  margin-bottom: var(--space-2);
+  color: var(--color-primary);
+  font-weight: 700;
+}
+
+.filter-option {
+  display: inline-flex;
+  min-height: 2.75rem;
+  align-items: center;
+  gap: var(--space-2);
+  color: var(--color-text);
+  cursor: pointer;
+}
+
+.filter-option input {
+  width: 1.125rem;
+  height: 1.125rem;
+  flex: 0 0 auto;
+  accent-color: var(--color-primary);
+}
+
+.filter-field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.filter-field .filter-label {
+  margin-bottom: 0;
+}
+
+.vaccinated-option {
+  margin-top: calc(var(--space-2) * -1);
+}
+
+.filter-submit {
+  width: 100%;
+}
+
+.adopt-pets {
+  min-width: 0;
+  flex: 1 1 auto;
+}
+
+.pets-heading {
+  margin-bottom: var(--space-4);
+}
+
+.pets-heading p {
+  margin-top: var(--space-1);
+  color: var(--color-text-muted);
+}
+
+.adopt-pet-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+}
+
+.adopt-pet-card {
+  display: flex;
+  min-width: 13rem;
+  flex: 1 1 calc((100% - 2 * var(--space-4)) / 3);
+  flex-direction: column;
+  background: var(--color-secondary);
+}
+
+.adopt-pet-image {
+  width: calc(100% - 2rem);
+  height: 14rem;
+  margin: var(--space-4) auto 0;
+  border: 1px solid var(--color-primary);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  object-fit: cover;
+  transition: transform var(--transition-standard);
+}
+
+.adopt-pet-card:hover .adopt-pet-image {
+  transform: scale(1.02);
+}
+
+.adopt-pet-details {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: center;
+  padding: var(--space-4);
+  text-align: center;
+}
+
+.adopt-pet-details h3 {
+  font-size: 1.35rem;
+}
+
+.pet-breed,
+.pet-facts {
+  color: var(--color-text-muted);
+}
+
+.pet-facts span {
+  padding-inline: var(--space-1);
+}
+
+.adopt-pet-description {
+  margin-top: var(--space-2);
+  color: var(--color-text-muted);
+}
+
+.adopt-pet-button {
+  min-height: 2.75rem;
+  margin-top: auto;
+  transform: translateY(0);
+}
+
+.adopt-pet-description + .adopt-pet-button {
+  margin-top: var(--space-4);
+}
+
+@media (max-width: 960px) {
+  .adopt-layout {
+    flex-direction: column;
+  }
+
+  .adopt-filters {
+    width: 100%;
+    flex-basis: auto;
+  }
+
+  .filter-form {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: flex-end;
+  }
+
+  .filter-group {
+    flex: 1 1 10rem;
+  }
+
+  .filter-field {
+    min-width: 10rem;
+    flex: 1 1 10rem;
+  }
+
+  .vaccinated-option {
+    flex: 1 1 10rem;
+    margin-top: 0;
+  }
+
+  .filter-submit {
+    width: auto;
+  }
+
+  .adopt-pet-card {
+    flex-basis: calc((100% - var(--space-4)) / 2);
+  }
+}
+
+@media (max-width: 480px) {
+  .adopt-main {
+    padding-block: var(--space-5);
+  }
+
+  .adopt-pet-card {
+    min-width: 100%;
+    flex-basis: 100%;
+  }
+
+  .filter-form {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .filter-submit {
+    width: 100%;
+  }
+}
