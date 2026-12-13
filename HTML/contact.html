@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Contact the Adopt Me pet adoption community.">
+    <title>Contact Us | Adopt Me</title>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/contact.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="site-nav container" aria-label="Main navigation">
+        <a class="site-brand" href="index.html">
+          <img class="site-brand-logo" src="icons/paw.svg" alt="">
+          <span class="site-brand-name">Adopt Me</span>
+        </a>
+
+        <div class="site-nav-links">
+          <a class="site-nav-link" href="index.html">Home</a>
+          <a class="site-nav-link" href="adopt.html">Adopt</a>
+          <a class="site-nav-link" href="contact.html" aria-current="page">Contact</a>
+        </div>
+
+        <div class="site-nav-actions">
+          <a class="button button-secondary" href="login.html">Login</a>
+          <a class="button button-secondary" href="register.html">Register</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="contact-intro container" id="contact-intro" aria-labelledby="contact-title">
+        <h1 id="contact-title">Contact Us</h1>
+        <p>We'd love to hear from you. Send us a message or get in touch directly.</p>
+      </section>
+
+      <section class="contact-layout container" id="contact-details" aria-label="Contact information and message form">
+        <aside class="card contact-information" aria-labelledby="contact-information-title">
+          <article>
+            <h2 id="contact-information-title">Let's Get in Touch</h2>
+            <p class="contact-information-intro">
+              Have a question about adopting or supporting a pet? Our team is happy to help.
+            </p>
+
+            <address class="contact-details">
+              <div class="contact-detail">
+                <span class="contact-detail-label">Email</span>
+                <a href="mailto:adopt-me@gmail.com">adopt-me@gmail.com</a>
+              </div>
+              <div class="contact-detail">
+                <span class="contact-detail-label">Phone</span>
+                <span>[Add phone number]</span>
+              </div>
+              <div class="contact-detail">
+                <span class="contact-detail-label">Address</span>
+                <span>Bedri Bajgora<br>Vushtrri, Kosovo</span>
+                <a
+                  class="contact-map-link"
+                  href="https://www.google.com/maps/search/?api=1&query=Bedri+Bajgora%2C+Vushtrri%2C+Kosovo"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >View location on map</a>
+              </div>
+              <div class="contact-detail">
+                <span class="contact-detail-label">Opening hours</span>
+                <span>[Add opening hours]</span>
+              </div>
+            </address>
+          </article>
+        </aside>
+
+        <section class="card contact-form-panel" aria-labelledby="message-title">
+          <h2 id="message-title">Send us a message</h2>
+          <p class="contact-form-intro">Fill in the form and we'll get back to you soon.</p>
+
+          <form class="contact-form" method="post">
+            <div class="contact-name-fields">
+              <div class="form-field">
+                <label class="form-label" for="first-name">First Name</label>
+                <input
+                  class="form-input"
+                  type="text"
+                  id="first-name"
+                  name="first-name"
+                  autocomplete="given-name"
+                  minlength="2"
+                  required
+                >
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="last-name">Last Name</label>
+                <input
+                  class="form-input"
+                  type="text"
+                  id="last-name"
+                  name="last-name"
+                  autocomplete="family-name"
+                  minlength="2"
+                  required
+                >
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label class="form-label" for="contact-email">Email</label>
+              <input
+                class="form-input"
+                type="email"
+                id="contact-email"
+                name="email"
+                autocomplete="email"
+                required
+              >
+            </div>
+
+            <div class="form-field">
+              <label class="form-label" for="subject">Subject</label>
+              <select class="form-select" id="subject" name="subject" required>
+                <option value="" selected disabled>Choose a subject</option>
+                <option value="adoption">Pet adoption</option>
+                <option value="volunteering">Volunteering</option>
+                <option value="support">Support or donation</option>
+                <option value="other">Other question</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label class="form-label" for="message">Message</label>
+              <textarea
+                class="form-textarea"
+                id="message"
+                name="message"
+                minlength="10"
+                required
+              ></textarea>
+            </div>
+
+            <label class="form-choice contact-consent" for="contact-consent">
+              <input type="checkbox" id="contact-consent" name="contact-consent" required>
+              <span>I agree to be contacted about my message.</span>
+            </label>
+
+            <button class="button button-primary contact-submit" type="submit">Send Now</button>
+          </form>
+        </section>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer-main container">
+        <section class="site-footer-brand">
+          <a class="site-brand" href="index.html">
+            <img class="site-brand-logo" src="icons/paw.svg" alt="">
+            <span class="site-brand-name">Adopt Me</span>
+          </a>
+          <p class="site-footer-description">
+            We help pets find loving homes and people find their new best friend.
+          </p>
+        </section>
+
+        <nav aria-label="Quick links">
+          <h2 class="site-footer-title">Pages</h2>
+          <ul class="site-footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="adopt.html">Adopt</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="login.html">Login</a></li>
+            <li><a href="register.html">Register</a></li>
+          </ul>
+        </nav>
+
+        <address class="site-footer-contact">
+          <h2 class="site-footer-title">Contact</h2>
+          <a href="mailto:adopt-me@gmail.com">adopt-me@gmail.com</a>
+          <p><strong>Phone:</strong> [Add phone number]</p>
+          <p><strong>Address:</strong> Bedri Bajgora, Vushtrri, Kosovo</p>
+        </address>
+
+        <section aria-label="Social media">
+          <h2 class="site-footer-title">Follow us</h2>
+          <div class="site-footer-socials">
+            <a class="social-link" href="https://www.instagram.com/" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5Zm0 2.2A2.8 2.8 0 0 0 4.2 7v10A2.8 2.8 0 0 0 7 19.8h10a2.8 2.8 0 0 0 2.8-2.8V7A2.8 2.8 0 0 0 17 4.2H7Zm5 3.1a4.7 4.7 0 1 1 0 9.4 4.7 4.7 0 0 1 0-9.4Zm0 2.2a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5Zm5.1-3.5a1.1 1.1 0 1 1 0 2.2 1.1 1.1 0 0 1 0-2.2Z"/></svg>
+            </a>
+            <a class="social-link" href="https://www.facebook.com/" aria-label="Facebook" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-8h2.7l.4-3.1h-3.1v-2c0-.9.3-1.5 1.6-1.5h1.7V3.6c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.1H7.3V13h2.8v8h3.4Z"/></svg>
+            </a>
+            <a class="social-link" href="https://www.youtube.com/" aria-label="YouTube" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8ZM9.8 15.3V8.7l5.7 3.3-5.7 3.3Z"/></svg>
+            </a>
+          </div>
+        </section>
+      </div>
+
+      <div class="site-footer-bottom">
+        <div class="container">
+          <p>&copy; 2026 Adopt Me. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
