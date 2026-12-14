@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Create an Adopt Me account to connect with pets looking for a home.">
+    <title>Sign Up | Adopt Me</title>
+    <link rel="stylesheet" href="../CSS/base.css">
+    <link rel="stylesheet" href="../CSS/layout.css">
+    <link rel="stylesheet" href="../CSS/components.css">
+    <link rel="stylesheet" href="../CSS/auth.css">
+    <script src="../JS/password-toggle.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="site-nav container" aria-label="Main navigation">
+        <a class="site-brand" href="index.html">
+          <img class="site-brand-logo" src="../ICONS/paw.png" alt="">
+          <span class="site-brand-name">Adopt Me</span>
+        </a>
+
+        <div class="site-nav-links">
+          <a class="site-nav-link" href="index.html">Home</a>
+          <a class="site-nav-link" href="adopt.html">Adopt</a>
+          <a class="site-nav-link" href="contact.html">Contact</a>
+        </div>
+
+        <div class="site-nav-actions">
+          <a class="button button-secondary" href="login.html">Login</a>
+          <a class="button button-primary" href="register.html" aria-current="page">Register</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="auth-main container">
+      <section class="auth-section" aria-labelledby="register-title">
+        <div class="auth-layout">
+          <aside class="auth-aside" aria-label="Pets looking for a loving home">
+            <img
+              class="auth-aside-image"
+              src="../IMG/hero-pets.jpg"
+              alt="A dog, cat, rabbit and small puppy sitting together."
+            >
+            <h2>Make room for a new best friend</h2>
+            <p>Your next step can help a pet find a safe, caring home.</p>
+          </aside>
+
+          <article class="card auth-card auth-card-register">
+            <div class="auth-heading">
+              <h1 id="register-title">Sign Up</h1>
+              <p>Create an account and help pets find loving homes.</p>
+            </div>
+
+            <form class="auth-form register-form" method="post">
+              <div class="register-name-fields">
+                <div class="form-field">
+                  <label class="form-label" for="first-name">First Name</label>
+                  <input
+                    class="form-input"
+                    type="text"
+                    id="first-name"
+                    name="first-name"
+                    autocomplete="given-name"
+                    minlength="2"
+                    required
+                  >
+                </div>
+
+                <div class="form-field">
+                  <label class="form-label" for="last-name">Last Name</label>
+                  <input
+                    class="form-input"
+                    type="text"
+                    id="last-name"
+                    name="last-name"
+                    autocomplete="family-name"
+                    minlength="2"
+                    required
+                  >
+                </div>
+              </div>
+
+              <div class="register-fields">
+                <div class="form-field">
+                  <label class="form-label" for="register-email">Email</label>
+                  <input
+                    class="form-input"
+                    type="email"
+                    id="register-email"
+                    name="email"
+                    autocomplete="email"
+                    required
+                  >
+                </div>
+
+                <div class="form-field">
+                  <label class="form-label" for="phone">Phone number</label>
+                  <input
+                    class="form-input"
+                    type="tel"
+                    id="phone"
+                    name="phone"
+                    autocomplete="tel"
+                    required
+                  >
+                </div>
+
+                <div class="form-field">
+                  <label class="form-label" for="city">City</label>
+                  <select class="form-select" id="city" name="city" required>
+                    <option value="" selected disabled>Select your city</option>
+                    <option value="tirana">Tirana</option>
+                    <option value="durres">Durrës</option>
+                    <option value="vlore">Vlorë</option>
+                    <option value="shkoder">Shkodër</option>
+                    <option value="elbasan">Elbasan</option>
+                    <option value="korce">Korçë</option>
+                  </select>
+                </div>
+
+                <fieldset class="register-choice-group">
+                  <legend class="form-label">Account Type</legend>
+                  <div class="register-choice-options">
+                    <label class="register-account-option" for="account-adopter">
+                      <input
+                        type="radio"
+                        id="account-adopter"
+                        name="account-type"
+                        value="adopter"
+                        required
+                      >
+                      <span class="register-account-copy">
+                        <strong>Adopter</strong>
+                        <span>Find a pet to welcome home.</span>
+                      </span>
+                    </label>
+                    <label class="register-account-option" for="account-shelter">
+                      <input
+                        type="radio"
+                        id="account-shelter"
+                        name="account-type"
+                        value="shelter-rescuer"
+                        required
+                      >
+                      <span class="register-account-copy">
+                        <strong>Shelter / Rescuer</strong>
+                        <span>Help pets find a caring family.</span>
+                      </span>
+                    </label>
+                  </div>
+                </fieldset>
+
+                <div class="form-field">
+                  <label class="form-label" for="register-password">Password</label>
+                  <div class="password-control">
+                    <input
+                      class="form-input"
+                      type="password"
+                      id="register-password"
+                      name="password"
+                      autocomplete="new-password"
+                      minlength="8"
+                      required
+                    >
+                    <button
+                      class="password-toggle"
+                      type="button"
+                      aria-label="Show password"
+                      aria-controls="register-password"
+                    >Show</button>
+                  </div>
+                </div>
+
+                <div class="form-field">
+                  <label class="form-label" for="confirm-password">Confirm password</label>
+                  <div class="password-control">
+                    <input
+                      class="form-input"
+                      type="password"
+                      id="confirm-password"
+                      name="confirm-password"
+                      autocomplete="new-password"
+                      minlength="8"
+                      required
+                    >
+                    <button
+                      class="password-toggle"
+                      type="button"
+                      aria-label="Show password"
+                      aria-controls="confirm-password"
+                    >Show</button>
+                  </div>
+                </div>
+              </div>
+
+              <label class="form-choice register-terms" for="terms">
+                <input type="checkbox" id="terms" name="terms" required>
+                <span>I agree to the Terms and Conditions</span>
+              </label>
+
+              <button class="button button-primary auth-submit" type="submit">Create Account</button>
+            </form>
+
+            <p class="auth-register-prompt">
+              Already have an account?
+              <a class="auth-text-link" href="login.html">Log In</a>
+            </p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer-main container">
+        <section class="site-footer-brand">
+          <a class="site-brand" href="index.html">
+            <img class="site-brand-logo" src="../ICONS/paw.png" alt="">
+            <span class="site-brand-name">Adopt Me</span>
+          </a>
+          <p class="site-footer-description">
+            We help pets find loving homes and people find their new best friend.
+          </p>
+        </section>
+
+        <nav aria-label="Quick links">
+          <h2 class="site-footer-title">Pages</h2>
+          <ul class="site-footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="adopt.html">Adopt</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="login.html">Login</a></li>
+            <li><a href="register.html">Register</a></li>
+          </ul>
+        </nav>
+
+        <address class="site-footer-contact">
+          <h2 class="site-footer-title">Contact</h2>
+          <a href="mailto:adopt-me@gmail.com">adopt-me@gmail.com</a>
+          <p><strong>Phone:</strong> [Add phone number]</p>
+          <p><strong>Address:</strong> Bedri Bajgora, Vushtrri, Kosovo</p>
+        </address>
+
+        <section aria-label="Social media">
+          <h2 class="site-footer-title">Follow us</h2>
+          <div class="site-footer-socials">
+            <a class="social-link" href="https://www.instagram.com/" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5Zm0 2.2A2.8 2.8 0 0 0 4.2 7v10A2.8 2.8 0 0 0 7 19.8h10a2.8 2.8 0 0 0 2.8-2.8V7A2.8 2.8 0 0 0 17 4.2H7Zm5 3.1a4.7 4.7 0 1 1 0 9.4 4.7 4.7 0 0 1 0-9.4Zm0 2.2a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5Zm5.1-3.5a1.1 1.1 0 1 1 0 2.2 1.1 1.1 0 0 1 0-2.2Z"/></svg>
+            </a>
+            <a class="social-link" href="https://www.facebook.com/" aria-label="Facebook" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-8h2.7l.4-3.1h-3.1v-2c0-.9.3-1.5 1.6-1.5h1.7V3.6c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.1H7.3V13h2.8v8h3.4Z"/></svg>
+            </a>
+            <a class="social-link" href="https://www.youtube.com/" aria-label="YouTube" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8ZM9.8 15.3V8.7l5.7 3.3-5.7 3.3Z"/></svg>
+            </a>
+          </div>
+        </section>
+      </div>
+
+      <div class="site-footer-bottom">
+        <div class="container">
+          <p>&copy; 2026 Adopt Me. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
+
